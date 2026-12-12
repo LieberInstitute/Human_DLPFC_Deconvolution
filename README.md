@@ -16,22 +16,29 @@ This is an integrative, multi-assay project including individual-matched data ge
 
 We hope that this repository will be useful for your research. Please use the following [BibTeX](https://en.wikipedia.org/wiki/BibTeX) information to cite this code repository as well as the data released by this project. Thank you!
 
-> **Benchmark of cellular deconvolution methods using a multi-assay reference dataset from postmortem human prefrontal cortex.**
+> **Benchmark of cellular deconvolution methods using a multi-assay dataset from postmortem human prefrontal cortex.**
 
 > Louise A. Huuki-Myers, Kelsey D. Montgomery, Sang Ho Kwon, Sophia Cinquemani, Nicholas J. Eagles, Daianna Gonzalez-Padilla, Sean K. Maden, Joel E. Kleinman, Thomas M. Hyde, Stephanie C. Hicks, Kristen R. Maynard, Leonardo Collado-Torres.
 
-> bioRxiv 2024.02.09.579665; doi: <https://doi.org/10.1101/2024.02.09.579665>
+> Genome Biology 26, 88 (2025); doi: <https://doi.org/10.1186/s13059-025-03552-3>
 
 ```
-@article {Huuki-Myers2024.02.09.579665,
+@article{Huuki-Myers2025,
 	author = {Louise A. Huuki-Myers and Kelsey D. Montgomery and Sang Ho Kwon and Sophia Cinquemani and Nicholas J. Eagles and Daianna Gonzalez-Padilla and Sean K. Maden and Joel E. Kleinman and Thomas M. Hyde and Stephanie C. Hicks and Kristen R. Maynard and Leonardo Collado-Torres},
-	title = {Benchmark of cellular deconvolution methods using a multi-assay reference dataset from postmortem human prefrontal cortex},
-	year = {2024},
-	doi = {10.1101/2024.02.09.579665},
-	publisher = {Cold Spring Harbor Laboratory},
-	journal = {bioRxiv}
+	title = {Benchmark of cellular deconvolution methods using a multi-assay dataset from postmortem human prefrontal cortex},
+	journal = {Genome Biology},
+	volume = {26},
+	number = {1},
+	pages = {88},
+	year = {2025},
+	month = {apr},
+	doi = {10.1186/s13059-025-03552-3},
+	url = {https://doi.org/10.1186/s13059-025-03552-3},
+	publisher = {Springer Science and Business Media LLC}
 }
 ```
+
+This work was previously available as a preprint: bioRxiv 2024.02.09.579665; doi: <https://doi.org/10.1101/2024.02.09.579665>.
 
 # Data access
 
